@@ -1,0 +1,17 @@
+{
+  "size": 0,
+  "side": "white",
+  "engine": "katago",
+  "lookahead": true,
+  "interval": 1.0,
+  "debug": false,
+  "autoplay": false,
+  "capture_mode": "window",
+  "roi": [
+    487,
+    65,
+    954,
+    953
+  ],
+  "window_roi": null
+}

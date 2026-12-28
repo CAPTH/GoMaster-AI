@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Runtime artifacts
+crash.log
+debug_*.png
+annotated.png
+
+# Build artifacts
+plugin/JustGoBridge/bin/
+plugin/JustGoBridge/obj/
+
+# Large data (downloaded/built separately)
+book/pro_games.db
+book/raw/
+book/_dataset/
+
+# KataGo runtime (binary + models, not versioned)
+katago/gtp_logs/
+katago/*.exe
+katago/*.dll
+katago/*.bin.gz
+katago/networks/
+
+# IDE
+.idea/
+.vscode/
